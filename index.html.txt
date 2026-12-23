@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>YouTube-Shorts-Automation</title></head>
+<body>
+  <h1>YouTube-Shorts-Automation</h1>
+  <p>Personal automation script operated by Nijam Enti? (GitHub: <a href="https://github.com/Lohith-99">Lohith-99</a>) to schedule YouTube Shorts uploads from Google Drive and Google Sheets.</p>
+  <p><a href="privacy.html">Privacy Policy</a></p>
+</body>
+</html>
